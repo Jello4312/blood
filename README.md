@@ -1,4 +1,4 @@
-# station.blood
+# trainboard.blood
 
 A live departure board for any Indian Railways station, in one Blood file. Red dot-matrix on black, station search as you type, a board that refreshes itself every 60 seconds, the trains running between any two stations, and a tracking page for any train. All the data comes from the [RailCore](https://railcore.tech) API.
 
@@ -21,7 +21,7 @@ One file, standard library only, plus `curl`. The key is read at run time and is
 
 ```sh
 export RAILCORE_KEY=rk_live_your_key_here
-blood run station.blood
+blood run trainboard.blood
 ```
 
 Then open <http://127.0.0.1:8787>.
