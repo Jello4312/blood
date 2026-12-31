@@ -55,17 +55,6 @@ Four, all `GET`, all with the key in an `X-RailCore-Key` header:
 
 Nothing else leaves your machine.
 
-## The free plan, and what breaks first
-
-RailCore Free is 500 requests a month, 100 a day and 60 a minute. Only successful responses count, and failed requests are free.
-
-Two things worth knowing before you share the link:
-
-- **The budget is per account, not per key**, and it is shared with everyone who opens the page. A second key does not reset anything. Ten people refreshing a board can use up a day's 100 in an hour.
-- **Free is for evaluation and personal projects.** A public site with real users is outside those terms. RailCore gives students and open-source projects Starter free for six months (40,000 requests a month, no daily cap): email [billing@railcore.tech](mailto:billing@railcore.tech) with a college address or a link to your public repo.
-
-When the day's requests run out, the board shows "Daily rate limit exceeded" until midnight. That message comes from RailCore, not from this file.
-
 ## Tests
 
 The bottom of the file has its own `test` blocks for the parsers, the ranking and the pages.
